@@ -1,0 +1,14 @@
+# data + generated outputs (large; regenerate with `python main.py`)
+data/
+outputs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# notebooks / os
+.ipynb_checkpoints/
+.DS_Store

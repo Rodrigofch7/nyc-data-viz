@@ -1,0 +1,7 @@
+geopandas>=0.14
+shapely>=2.0
+pandas
+numpy
+matplotlib
+requests
+pyarrow
